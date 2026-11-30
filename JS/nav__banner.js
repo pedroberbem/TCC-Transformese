@@ -38,22 +38,22 @@ const isSubfolder = window.location.pathname.includes('/HTML/') || window.locati
 const basePath = isSubfolder ? '../Imagens/Fundos Gradiente/' : 'Imagens/Fundos Gradiente/';
 
 const bgImages = [
-   `${basePath}gradiente1.png`,
-   `${basePath}gradiente2.png`,
-   `${basePath}gradiente3.png`,
-   `${basePath}gradiente4.png`,
-   `${basePath}gradiente5.png`,
-   `${basePath}gradiente6.png`,
-   `${basePath}gradiente7.png`,
-   `${basePath}gradiente8.png`,
-   `${basePath}gradiente9.png`,
-   `${basePath}gradiente10.png`,
-   `${basePath}gradiente11.png`,
-   `${basePath}gradiente12.png`,
-   `${basePath}gradiente13.png`,
-   `${basePath}gradiente14.png`,
-   `${basePath}gradiente15.png`,
-   `${basePath}gradiente16.png`
+   `${basePath}gradiente1.webp`,
+   `${basePath}gradiente2.webp`,
+   `${basePath}gradiente3.webp`,
+   `${basePath}gradiente4.webp`,
+   `${basePath}gradiente5.webp`,
+   `${basePath}gradiente6.webp`,
+   `${basePath}gradiente7.webp`,
+   `${basePath}gradiente8.webp`,
+   `${basePath}gradiente9.webp`,
+   `${basePath}gradiente10.webp`,
+   `${basePath}gradiente11.webp`,
+   `${basePath}gradiente12.webp`,
+   `${basePath}gradiente13.webp`,
+   `${basePath}gradiente14.webp`,
+   `${basePath}gradiente15.webp`,
+   `${basePath}gradiente16.webp`
 ];
 
 let currentBgIndex = 0;
