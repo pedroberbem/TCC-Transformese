@@ -1,6 +1,6 @@
 .container {
   max-width: 1120px;
-  margin-inline: 1rem;
+  margin-inline: 1.5rem;
 }
 
 .main {
@@ -15,6 +15,7 @@
   left: 0;
   background-color: transparent;
   z-index: 100;
+  
 }
 
 .nav {
@@ -56,7 +57,9 @@
 }
 
 .nav__logo img {
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.8));
+  width: 70px;
+  height: auto;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.6));
 }
 
 /* Navigation for mobile devices */
