@@ -214,3 +214,20 @@
     margin-top: -30px;
   }
 }
+
+/* ==========================================
+   CORREÇÃO PARA LINKS DE TELEFONE E EMAIL (MOBILE)
+   ========================================== */
+.contato a,
+a[href^="tel"],
+a[href^="mailto"] {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+.contato a:hover,
+a[href^="tel"]:hover,
+a[href^="mailto"]:hover {
+  color: #F26E21 !important;
+}
