@@ -23,7 +23,7 @@ jobs:
           aws-region: us-east-2
 
       - name: Sincronizar arquivos com o S3
-        run: aws s3 sync . s3://bucket-rgb --delete --exclude ".git/*" --exclude ".github/*" --exclude ".vscode/*" --exclude "README.md"
+        run: aws s3 sync . s3://bucket-rgb --delete --exclude ".git/*" --exclude ".github/*" --exclude ".vscode/*" --exclude "*.md"
 
       - name: Invalidar cache do CloudFront
         run: aws cloudfront create-invalidation --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} --paths "/*"
